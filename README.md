@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://aboutayushrai.vercel.app"><img src="https://img.shields.io/badge/Portfolio-E4405F?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://ayushmaanrai.dpdns.org/"><img src="https://img.shields.io/badge/Portfolio-E4405F?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
   <a href="https://linkedin.com/in/ayushrai1092"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:raiayushmaan1092@gmail.com"><img src="https://img.shields.io/badge/Email-FF6B35?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <img src="https://komarev.com/ghpvc/?username=tessstarkbankai&label=Profile%20Views&color=E4405F&style=for-the-badge" alt="Profile views"/>
@@ -234,7 +234,7 @@ Computer-vision waste classifier at **92% accuracy**, with a Streamlit dashboard
 
 <p align="center">
   <b>Let's build something that ships.</b><br/>
-  <a href="mailto:raiayushmaan1092@gmail.com">raiayushmaan1092@gmail.com</a> · <a href="https://aboutayushrai.vercel.app">aboutayushrai.vercel.app</a>
+  <a href="mailto:raiayushmaan1092@gmail.com">raiayushmaan1092@gmail.com</a> · <a href="https://ayushmaanrai.dpdns.org/">ayushmaanrai.dpdns.org</a>
 </p>
 
 <p align="center">
