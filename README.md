@@ -1,6 +1,6 @@
 <!-- ═══════════════════════ HEADER ═══════════════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:E4405F,50:FF6B35,100:F7B731&height=200&section=header&text=Ayush%20Rai&fontSize=56&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=Software%20Engineer%20%E2%80%A2%20Full%20Stack%20%E2%80%A2%20Applied%20AI%20%26%20LLM%20Systems&descSize=18&descAlignY=58" width="100%" alt="header"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:E4405F,50:FF6B35,100:F7B731&height=200&section=header&text=Ayush%20Rai&fontSize=56&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=Software%20Engineer%20%E2%80%A2%20Full%20Stack%20%E2%80%A2%20Applied%20AI%20and%20LLM%20Systems&descSize=18&descAlignY=58" width="100%" alt="Ayush Rai"/>
 </p>
 
 <p align="center">
@@ -8,22 +8,22 @@
 </p>
 
 <p align="center">
-  <a href="https://aboutayushrai.vercel.app"><img src="https://img.shields.io/badge/Portfolio-E4405F?style=for-the-badge&logo=vercel&logoColor=white"/></a>
-  <a href="https://linkedin.com/in/ayushrai1092"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:raiayushmaan1092@gmail.com"><img src="https://img.shields.io/badge/Email-FF6B35?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <img src="https://komarev.com/ghpvc/?username=tessstarkbankai&label=Profile%20Views&color=E4405F&style=for-the-badge" alt="views"/>
+  <a href="https://aboutayushrai.vercel.app"><img src="https://img.shields.io/badge/Portfolio-E4405F?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://linkedin.com/in/ayushrai1092"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:raiayushmaan1092@gmail.com"><img src="https://img.shields.io/badge/Email-FF6B35?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <img src="https://komarev.com/ghpvc/?username=tessstarkbankai&label=Profile%20Views&color=E4405F&style=for-the-badge" alt="Profile views"/>
 </p>
 
 <!-- ═══════════════════════ TERMINAL CARD ═══════════════════════ -->
 <p align="center">
-  <img src="./ayush-card.svg" width="100%" alt="Ayush Rai — terminal profile card"/>
+  <img src="./ayush-card.svg" width="100%" alt="Ayush Rai terminal profile card"/>
 </p>
 
 ---
 
 ## 🚀 About Me
 
-I'm a **Software Engineer** with **1+ years** of shipping production full-stack and AI systems for real businesses. I like owning things end to end: schema design, APIs, UI, the LLM layer, and the Docker release that ships it.
+I'm a **Software Engineer** with **2+ years** of shipping production full-stack and AI systems for real businesses. I like owning things end to end: schema design, APIs, UI, the LLM layer, and the Docker release that ships it.
 
 Right now I'm building an **AI-native sales CRM at Pacecourt** that replaced Zoho CRM for 45+ users in 4 weeks. On the side I build autonomous coding agents and self-improving fine-tuning pipelines.
 
@@ -186,20 +186,20 @@ Computer-vision waste classifier at **92% accuracy**, with a Streamlit dashboard
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,ts,js,cpp,react,vue,redux,tailwind,vite,nodejs,express,graphql&perline=12" alt="frontend and backend"/>
+  <img src="https://skillicons.dev/icons?i=py,ts,js,cpp,react,vue,redux,tailwind,vite,nodejs,express,graphql&perline=12" alt="Languages, frontend and backend"/>
   <br/><br/>
-  <img src="https://skillicons.dev/icons?i=mysql,mongodb,docker,azure,git,github,pytorch,tensorflow,opencv&perline=12" alt="data, devops and ai"/>
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb,docker,azure,git,github,pytorch,tensorflow,opencv&perline=12" alt="Data, DevOps and AI"/>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white"/>
-  <img src="https://img.shields.io/badge/RAG-E4405F?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Unsloth-FF6B35?style=flat-square"/>
-  <img src="https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white"/>
-  <img src="https://img.shields.io/badge/OAuth_2.0-EB5424?style=flat-square&logo=auth0&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SuiteCRM-1E88E5?style=flat-square"/>
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain"/>
+  <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama"/>
+  <img src="https://img.shields.io/badge/RAG-E4405F?style=flat-square" alt="RAG"/>
+  <img src="https://img.shields.io/badge/Unsloth-FF6B35?style=flat-square" alt="Unsloth"/>
+  <img src="https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white" alt="MariaDB"/>
+  <img src="https://img.shields.io/badge/OAuth_2.0-EB5424?style=flat-square&logo=auth0&logoColor=white" alt="OAuth 2.0"/>
+  <img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white" alt="Vitest"/>
+  <img src="https://img.shields.io/badge/SuiteCRM-1E88E5?style=flat-square" alt="SuiteCRM"/>
 </p>
 
 ---
@@ -207,16 +207,16 @@ Computer-vision waste classifier at **92% accuracy**, with a Streamlit dashboard
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=tessstarkbankai&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=E4405F&icon_color=FF6B35&border_radius=12" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tessstarkbankai&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=E4405F&border_radius=12" height="165"/>
+  <img src="./profile/stats.svg" height="165" alt="GitHub stats"/>
+  <img src="./profile/top-langs.svg" height="165" alt="Top languages"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=tessstarkbankai&theme=radical&hide_border=true&background=0D1117&ring=E4405F&fire=FF6B35&currStreakLabel=E4405F&border_radius=12" />
+  <img src="./profile/streak.svg" alt="GitHub streak"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=tessstarkbankai&bg_color=0D1117&color=E4405F&line=E4405F&point=FF6B35&area=true&area_color=E4405F&hide_border=true&radius=12" width="100%"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=tessstarkbankai&bg_color=0D1117&color=E4405F&line=E4405F&point=FF6B35&area=true&area_color=E4405F&hide_border=true&radius=12" width="100%" alt="Contribution graph"/>
 </p>
 
 ---
@@ -238,5 +238,5 @@ Computer-vision waste classifier at **92% accuracy**, with a Streamlit dashboard
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:F7B731,50:FF6B35,100:E4405F&height=120&section=footer" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:F7B731,50:FF6B35,100:E4405F&height=120&section=footer" width="100%" alt="footer"/>
 </p>
