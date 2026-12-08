@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="Consolas,'Courier New',monospace" width="990px" height="580px" font-size="16px">
+<style>
+@font-face { font-family: ConsolasFallback; src: local('Consolas'); }
+.bg { fill: #161b22; stroke: #E4405F; stroke-width: 1.5; stroke-opacity: .35; }
+text, tspan { white-space: pre; }
+.txt { fill: #c9d1d9; }
+.key { fill: #ff7b9c; }
+.value { fill: #a5d6ff; }
+.cc { fill: #616e7f; }
+.hd { fill: #c9d1d9; font-weight: bold; }
+.up { fill: #3fb950; }
+.cursor { fill: #E4405F; animation: blink 1s steps(1) infinite; }
+@keyframes blink { 50% { opacity: 0; } }
+@media (prefers-color-scheme: light) {
+  .bg { fill: #f6f8fa; stroke: #E4405F; }
+  .txt, .hd { fill: #24292f; }
+  .key { fill: #cf222e; }
+  .value { fill: #0a3069; }
+  .cc { fill: #b0bccb; }
+  .up { fill: #1a7f37; }
+}
+</style>
+<defs>
+  <linearGradient id="art" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#E4405F"/>
+    <stop offset="55%" stop-color="#FF6B35"/>
+    <stop offset="100%" stop-color="#F7B731"/>
+  </linearGradient>
+</defs>
+<rect class="bg" width="988px" height="578px" x="1" y="1" rx="15"/>
+
+<!-- ASCII portrait -->
+<text x="15" y="30" fill="url(#art)" xml:space="preserve">
+<tspan x="15" y="30">            .:%@@@@@@@%:.</tspan>
+<tspan x="15" y="50">         ,%@@@@@@@@@@@@@@@%,</tspan>
+<tspan x="15" y="70">        %@@@@@@@@@@@@@@@@@@@%</tspan>
+<tspan x="15" y="90">       :@@@@%%%%%%%%%%%%%@@@@:</tspan>
+<tspan x="15" y="110">       @@@%:'           ':%@@@</tspan>
+<tspan x="15" y="130">       @@%                 %@@</tspan>
+<tspan x="15" y="150">      |%  ,-----.   ,-----.  %|</tspan>
+<tspan x="15" y="170">     (|   | (o) |---| (o) |   |)</tspan>
+<tspan x="15" y="190">      |   '-----'   '-----'   |</tspan>
+<tspan x="15" y="210">      |           )           |</tspan>
+<tspan x="15" y="230">      |          '-'          |</tspan>
+<tspan x="15" y="250">       \   .:%%%%%%%%%%%:.   /</tspan>
+<tspan x="15" y="270">        \%%%%%  -===-  %%%%%/</tspan>
+<tspan x="15" y="290">         \%%%%%%%%%%%%%%%%%/</tspan>
+<tspan x="15" y="310">           '%%%%%%%%%%%%%'</tspan>
+<tspan x="15" y="330">            |:.       .:|</tspan>
+<tspan x="15" y="350">         __/|  \     /  |\__</tspan>
+<tspan x="15" y="370">      .:%@@@@@\ \___/ /@@@@@%:.</tspan>
+<tspan x="15" y="390">    .%@@@@@@@@|\ |#| /|@@@@@@@@%.</tspan>
+<tspan x="15" y="410">  .%@@@@@@@@@@| \|#|/ |@@@@@@@@@@%.</tspan>
+<tspan x="15" y="430"> %@@@@@@@@@@@@\  |#|  /@@@@@@@@@@@@%</tspan>
+<tspan x="15" y="450">@@@@@@@@@@@@@@ \ /#\ / @@@@@@@@@@@@@@</tspan>
+<tspan x="15" y="470">@@@@@@@@@@@@@@ \|###|/ @@@@@@@@@@@@@@</tspan>
+<tspan x="15" y="490">@@@@@@@@@@@@@@@ |###| @@@@@@@@@@@@@@@</tspan>
+<tspan x="15" y="510">@@@@@@@@@@@@@@@@\###/@@@@@@@@@@@@@@@@</tspan>
+<tspan x="15" y="530">@@@@@@@@@@@@@@@@@\#/@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="15" y="550">@@@@@@@@@@@@@@@@@@V@@@@@@@@@@@@@@@@@@</tspan>
+</text>
+
+<!-- Info panel -->
+<text x="390" y="30" class="txt" xml:space="preserve">
+<tspan x="390" y="30" class="hd">ayush@rai</tspan> ----------------------------------------------------
+<tspan x="390" y="50" class="cc">. </tspan><tspan class="key">Role</tspan>:<tspan class="cc"> ................... </tspan><tspan class="value">Software Engineer, Full Stack &amp; AI</tspan>
+<tspan x="390" y="70" class="cc">. </tspan><tspan class="key">Company</tspan>:<tspan class="cc"> .............................. </tspan><tspan class="value">Pacecourt, New Delhi</tspan>
+<tspan x="390" y="90" class="cc">. </tspan><tspan class="key">Focus</tspan>:<tspan class="cc"> ............................ </tspan><tspan class="value">Applied AI &amp; LLM Systems</tspan>
+<tspan x="390" y="110" class="cc">. </tspan><tspan class="key">Experience</tspan>:<tspan class="cc"> ......................... </tspan><tspan class="value">2+ years in production</tspan>
+<tspan x="390" y="130" class="cc">. </tspan><tspan class="key">Education</tspan>:<tspan class="cc"> ...................... </tspan><tspan class="value">B.Tech CSE | GATE CSE 2026</tspan>
+<tspan x="390" y="150" class="cc">.</tspan>
+<tspan x="390" y="170" class="hd">- Tech Stack</tspan> -------------------------------------------------
+<tspan x="390" y="190" class="cc">. </tspan><tspan class="key">Languages.Code</tspan>:<tspan class="cc"> ........ </tspan><tspan class="value">Python, TypeScript, JavaScript, C++</tspan>
+<tspan x="390" y="210" class="cc">. </tspan><tspan class="key">Stack.Frontend</tspan>:<tspan class="cc"> .............. </tspan><tspan class="value">React, Vue 3, Redux, Tailwind</tspan>
+<tspan x="390" y="230" class="cc">. </tspan><tspan class="key">Stack.Backend</tspan>:<tspan class="cc"> ............. </tspan><tspan class="value">Node.js, Express, GraphQL, REST</tspan>
+<tspan x="390" y="250" class="cc">. </tspan><tspan class="key">Stack.Data</tspan>:<tspan class="cc"> ........................ </tspan><tspan class="value">MariaDB, MySQL, MongoDB</tspan>
+<tspan x="390" y="270" class="cc">. </tspan><tspan class="key">Stack.AI</tspan>:<tspan class="cc"> ......... </tspan><tspan class="value">RAG, LangChain, Ollama, Unsloth, PyTorch</tspan>
+<tspan x="390" y="290" class="cc">. </tspan><tspan class="key">Stack.DevOps</tspan>:<tspan class="cc"> ................ </tspan><tspan class="value">Docker, Azure, Git, Graph API</tspan>
+<tspan x="390" y="310" class="cc">.</tspan>
+<tspan x="390" y="330" class="hd">- Impact</tspan> -----------------------------------------------------
+<tspan x="390" y="350" class="cc">. </tspan><tspan class="key">CRM.Migration</tspan>:<tspan class="cc"> .................. </tspan><tspan class="value">28K+ leads, zero data loss</tspan>
+<tspan x="390" y="370" class="cc">. </tspan><tspan class="key">CRM.Savings</tspan>:<tspan class="cc"> .................... </tspan><tspan class="up">₹6 lakh / year in licences</tspan>
+<tspan x="390" y="390" class="cc">. </tspan><tspan class="key">Response.Time</tspan>:<tspan class="cc"> ............................. </tspan><tspan class="up">5 hrs -&gt; 22 min</tspan>
+<tspan x="390" y="410" class="cc">. </tspan><tspan class="key">Quote.Time</tspan>:<tspan class="cc"> .......................... </tspan><tspan class="up">25 min -&gt; under 3 min</tspan>
+<tspan x="390" y="430" class="cc">. </tspan><tspan class="key">AI.Triage</tspan>:<tspan class="cc"> ........................ </tspan><tspan class="up">-35% manual sales triage</tspan>
+<tspan x="390" y="450" class="cc">.</tspan>
+<tspan x="390" y="470" class="hd">- Contact</tspan> ----------------------------------------------------
+<tspan x="390" y="490" class="cc">. </tspan><tspan class="key">Email</tspan>:<tspan class="cc"> .......................... </tspan><tspan class="value">raiayushmaan1092@gmail.com</tspan>
+<tspan x="390" y="510" class="cc">. </tspan><tspan class="key">LinkedIn</tspan>:<tspan class="cc"> ..................................... </tspan><tspan class="value">ayushrai1092</tspan>
+<tspan x="390" y="530" class="cc">. </tspan><tspan class="key">Portfolio</tspan>:<tspan class="cc"> ........................ </tspan><tspan class="value">aboutayushrai.vercel.app</tspan>
+<tspan x="390" y="550" class="cc">. </tspan><tspan class="key">GitHub</tspan>:<tspan class="cc"> .................................... </tspan><tspan class="value">Tessstarkbankai</tspan><tspan class="cursor"> _</tspan>
+</text>
+</svg>
